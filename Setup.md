@@ -1,4 +1,3 @@
-## SETUP
 ### Generate Token  
 #### Creating a New Discord Application/Bot:  
   - Visit the [Discord Developer Portal](https://discord.com/developers/applications).
