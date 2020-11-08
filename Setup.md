@@ -68,7 +68,7 @@ You will need to fill in the required fields in the config file before running t
     - Put the contents in the pom.xml of your Maplestory source
 
 ### Option B: Manual Dependency Management
-... You're on your own for this (unless someone wishes to contribute documentation). ```
+... You're on your own for this (unless someone wishes to contribute documentation).
 
 
 ## 4.1. Setting up the Web Api
@@ -85,7 +85,6 @@ You will need to fill in the required fields in the config file before running t
         SpringApplication.run(ApiApplication.class);
     }
 }
-```
 
 
 
