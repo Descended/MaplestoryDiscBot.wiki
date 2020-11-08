@@ -5,5 +5,5 @@ This bot allows direct access to and/or manipulation of data via the database, a
 
 This Wiki contains various information that may be of use to you, such as guides on setting up the bot for the first time, as well as other technical information.  
 
-This project is proudly brought to you by the team from SpiritMS.  
+### This project is proudly brought to you by the team from **SpiritMS**.  
 ![Team Spirit](https://media.discordapp.net/attachments/731528944402300977/774808132169760828/spirit_banner.png?width=1220&height=610)
