@@ -6,8 +6,10 @@
   - [Run the bot][launch]
 ### Miscellaneous
   - [Technical Details][tech]
+  - [FAQ][faq]
 
 [home]: https://github.com/Descended/MaplestoryDiscBot/wiki
 [setup]: https://github.com/Descended/MaplestoryDiscBot/wiki/Setup
 [launch]: https://github.com/Descended/MaplestoryDiscBot/wiki/Launch
 [tech]: https://github.com/Descended/MaplestoryDiscBot/wiki/Technical-Details
+[faq]: https://github.com/Descended/MaplestoryDiscBot/wiki/FAQ
