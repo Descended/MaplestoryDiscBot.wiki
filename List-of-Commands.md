@@ -1,0 +1,46 @@
+### Player Commands
+  - Display help page
+    - `!help`
+    - `!commands`
+  - Display character info
+    - `!character <name>`
+    - `!char <name>`
+    - `!player <name>`
+  - Display guild info
+    - `!guild <name>`
+    - `!guildinfo <name>`
+  - Display ranking
+    - `!rankings <category>`
+    - `!ranking <category>`
+    - `!ranktop <category>`
+  - Display online players
+    - `!online`
+  - Display credits
+    - `!credits`
+    - `!credit`
+  - Display server info
+    - `!info`
+  
+### Admin Commands  
+  - Transfer items **_Currently Disabled_**
+    - `!duey <name> <item> <quantity>`
+    - `!giveitem <name> <item> <quantity>`
+  - Disconnect player
+    - `!dc <character>`
+  - Whisper to player in-game
+    - `!whisper <name> <message>`
+    - `!msg <name> <message>`
+  - Post in-game notice
+    - `!notice <message>`
+  - Unban player in-game
+    - `!unban <player>`
+    - `!pardon <player>`
+  - Promote player to GM in-game
+    - `!setgmlevel <player> <level>`
+    - `!makegm <player> <level>`
+  - Award vote points
+    - `!givevp <name> <amount>`
+    - `!addvp <name> <amount>`
+  - Award item to 1 lucky winner **_Currently Disabled_**
+    - `!giveaway <time in minutes> <description>`
+    - `!ga <time in minutes> <description>`
