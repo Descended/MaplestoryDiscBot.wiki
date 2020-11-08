@@ -83,7 +83,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class ApiApplication { 
     public static void init() {
-        pringApplication.run(ApiApplication.class);
+        SpringApplication.run(ApiApplication.class);
     }
 }
 ```
