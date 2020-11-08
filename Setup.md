@@ -88,7 +88,7 @@ public class ApiApplication {
     }
 }  
 ```
-  - Now head to this page and download the premade Api functions or make your own
+  - Now head to this [page](https://github.com/Descended/MaplestoryDiscBot/releases/tag/v0.1.1-alpha) and download the premade Api functions or make your own
 
   - After that go to the class that launches your Maplestory server and add: 
 ```java
