@@ -84,7 +84,7 @@ You will need to fill in the required fields in the config file before running t
       public static void init() {
         SpringApplication.run(ApiApplication.class);
     }
-}
+}```
 
 
 
