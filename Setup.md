@@ -45,6 +45,7 @@ Go to the [release page](https://github.com/Descended/MaplestoryDiscBot/releases
     - Select **Bot** in the left side-panel.
   - Click on the **Add Bot** button (under the **Build-A-Bot** section), at the top right of the page. 
   - Under **Token**, click on the **Copy** button to have it added to your clipboard. :octocat:
+    - Note: Scroll down to `SERVER MEMBER INTENTS` and enable it for the bot to access role adding feature!
 ---
 ## 3. Configure The Bot
 **PLEASE CONFIGURE THE BOT PRIOR TO FIRST USE**  
