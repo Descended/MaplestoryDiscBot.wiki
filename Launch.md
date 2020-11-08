@@ -3,6 +3,8 @@
 Run the batch file `start.bat`  
   - Follow through the on-screen instructions.  
 
+Note: If you would like the bot to restart itself on crashes, un-comment out lines 26-27 & 34-35.
+
 ---
 ### Manual launch Method:
 #### Option A: Using the virtual environment
