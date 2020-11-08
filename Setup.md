@@ -80,10 +80,9 @@ You will need to fill in the required fields in the config file before running t
     import org.springframework.boot.autoconfigure.SpringBootApplication;
 
     @SpringBootApplication
-    public class ApiApplication {
-        
-        public static void init() {
-           SpringApplication.run(ApiApplication.class);
+    public class ApiApplication { 
+      public static void init() {
+        SpringApplication.run(ApiApplication.class);
     }
 }
 ```
