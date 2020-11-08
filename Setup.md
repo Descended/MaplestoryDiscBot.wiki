@@ -75,17 +75,17 @@ You will need to fill in the required fields in the config file before running t
     - After installing make a new folder where you handle everything for the Api.
     - Make a new file called ApiApplication with the following code:
     ```java
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
+    import org.springframework.boot.SpringApplication;
+    import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootApplication
-public class ApiApplication {
-
-    public static void init() {
-        SpringApplication.run(ApiApplication.class);
+    @SpringBootApplication
+    public class ApiApplication {
+        
+        public static void init() {
+           SpringApplication.run(ApiApplication.class);
     }
+}
 
-}```
 
 
 
