@@ -58,7 +58,7 @@ You will need to fill in the required fields in the config file before running t
 **NOTE:** This bot assumes that it is run on the same machine as the private server & its database.
   - This behaviour may be altered in the config file as well.  
 
-## 4. Setting up the Web Api
+## 4. Installing the Web Api
   **The Web Api is used to establish a connection between the Discord bot and the Maplestory Source.**
 ### Option A: Maven-based Project
   - Head to [start.spring.io](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.3.5.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.Spirit&artifactId=API&name=Spirit&description=Web%20Api&packageName=com.Spirit.API&dependencies=web)  
@@ -69,3 +69,23 @@ You will need to fill in the required fields in the config file before running t
 
 ### Option B: Manual Dependency Management
 ... You're on your own for this (unless someone wishes to contribute documentation).
+
+
+## 5. Setting up the Web Api
+    - After installing make a new folder where you handle everything for the Api.
+    - Make a new file called ApiApplication with the following code:
+    ```java
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ApiApplication {
+
+    public static void init() {
+        SpringApplication.run(ApiApplication.class);
+    }
+
+}```
+
+
+
