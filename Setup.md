@@ -57,3 +57,9 @@ You will need to fill in the required fields in the config file before running t
   
 **NOTE:** This bot assumes that it is run on the same machine as the private server & its database.
   - This behaviour may be altered in the config file as well.  
+
+## 4. Setting up the Web Api
+### Head to [start.spring.io](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.3.5.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.Spirit&artifactId=API&name=Spirit&description=Web%20Api&packageName=com.Spirit.API&dependencies=web)
+    - Change the java version to the one you're using.
+    - If your project is not a maven project visit [this](https://www.jetbrains.com/help/idea/convert-a-regular-project-into-a-maven-project.html) tutorial by Jetbrains
+
