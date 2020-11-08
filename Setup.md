@@ -60,6 +60,7 @@ You will need to fill in the required fields in the config file before running t
 
 ## 4. Setting up the Web Api
 ### Option A: Maven-based Project
+  ** The Web Api is used to establish a connection between the Discord bot and the Maplestory Source. **
   - Head to [start.spring.io](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.3.5.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.Spirit&artifactId=API&name=Spirit&description=Web%20Api&packageName=com.Spirit.API&dependencies=web)  
     - Change the java version to the one you're using and make sure "Spring Web" is in the dependencies list.  
     - If your project is not a maven project visit [this](https://www.jetbrains.com/help/idea/convert-a-regular-project-into-a-maven-project.html) tutorial by Jetbrains  
