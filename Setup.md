@@ -66,6 +66,7 @@ You will need to fill in the required fields in the config file before running t
     - If your project is not a maven project visit [this](https://www.jetbrains.com/help/idea/convert-a-regular-project-into-a-maven-project.html) tutorial by Jetbrains  
     - Grab the pom.xml from the generated zip file.
     - Put the contents in the pom.xml of your Maplestory source
+    - Maven should automatically import everything thats needed, if this is not the case opent he Maven tab and click on "Reimport all Maven Projects"
 
 ### Option B: Manual Dependency Management
 ... You're on your own for this (unless someone wishes to contribute documentation).
