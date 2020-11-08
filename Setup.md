@@ -90,5 +90,12 @@ public class ApiApplication {
 ```
   - Now head to this page and download the premade Api functions or make your own
 
+  - After that go to the class that launches your Maplestory server and add: 
+```java
+ApiApplication.init();
+```
+  
+
+
 
 
