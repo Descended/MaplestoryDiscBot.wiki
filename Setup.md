@@ -71,9 +71,10 @@ You will need to fill in the required fields in the config file before running t
 ... You're on your own for this (unless someone wishes to contribute documentation).
 
 
-## 5. Setting up the Web Api
+## 4.1. Setting up the Web Api
+
     - After installing make a new folder where you handle everything for the Api.
-    - Make a new file called ApiApplication with the following code:
+    - Make a new file called ApiApplication with the following code
 
 
 
