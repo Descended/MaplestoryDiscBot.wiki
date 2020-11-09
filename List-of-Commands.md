@@ -44,3 +44,11 @@
   - Award item to 1 lucky winner **_Currently Disabled_**
     - `!giveaway <time in minutes> <description>`
     - `!ga <time in minutes> <description>`
+  - Start advanced verbose logging for debug purposes
+    - `!startlogging`
+    - `!startlog`
+    - `!onlogger`
+  - Stop advanced verbose logging for debug purposes
+    - `!stoplogging`
+    - `!stoplog`
+    - `!offlogger`
