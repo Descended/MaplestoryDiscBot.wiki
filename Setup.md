@@ -31,51 +31,52 @@ Here are 3 ways you can do this:
 
 
 ### Option B: Official releases (zip files)
-Alternatively, you may choose to download the stable releases.  
-Go to the [release page](https://github.com/Descended/MaplestoryDiscBot/releases) to find all the source code archives.
+Alternatively, you may choose to download the stable releases:  
+Go to the [release page](https://github.com/Descended/MaplestoryDiscBot/releases) to find all the source code archives
 
 ---
 ## 2. Generate A Token  
 #### Creating a New Discord Application/Bot:  
-  - Visit the [Discord Developer Portal](https://discord.com/developers/applications).
-    - Login (if applicable).
-  - Click on the **New Application** button, at the top right of the page.
-    - Enter your desired application name.
+  - Visit the [Discord Developer Portal](https://discord.com/developers/applications)
+    - Login (if applicable)
+  - Click on the **New Application** button, at the top right of the page
+    - Enter your desired application name
   - Make sure the new application that you've just created is currently selected (which should automatically be the case)
-    - Select **Bot** in the left side-panel.
-  - Click on the **Add Bot** button (under the **Build-A-Bot** section), at the top right of the page. 
-  - Under **Token**, click on the **Copy** button to have it added to your clipboard. :octocat:
-    - Note: Scroll down to `SERVER MEMBER INTENTS` and enable it for the bot to access role adding feature!
+    - Select **Bot** in the left side-panel
+  - Click on the **Add Bot** button (under the **Build-A-Bot** section), at the top right of the page 
+  - Under **Token**, click on the **Copy** button to have it added to your clipboard :octocat:
+    - Note: Scroll down to `SERVER MEMBER INTENTS` and enable it for the bot to access role adding feature! (See [FAQ](https://github.com/Descended/MaplestoryDiscBot/wiki/FAQ))
 ---
 ## 3. Configure The Bot
 **PLEASE CONFIGURE THE BOT PRIOR TO FIRST USE**  
-You will need to fill in the required fields in the config file before running the bot for the first time.  
+You will need to fill in the required fields in the config file before running the bot for the first time!  
 
 **Configuration file path: `src/settings/Config.py`**  
-  - The config file has all the required fields marked out as **REQUIRED**.  
-  - The config file has all its fields explained with comments.   
+  - The config file has all the required fields marked out as **REQUIRED**  
+  - The config file has all its fields explained with comments   
   
-**NOTE:** This bot assumes that it is run on the same machine as the private server & its database.
-  - This behaviour may be altered in the config file as well.  
+**NOTE:** This bot assumes that it is run on the same machine as the private server & its database
+  - This behaviour can be altered through the config file as well  
 
 ## 4. Installing the Web Api
-  **The Web Api is used to establish a connection between the Discord bot and the Maplestory Source.**
+**The Web Api is used to establish a connection between the Discord bot and the MapleStory server, for a feature-rich Discord presence**  
+At the moment, it only supports HeavenMS-based sources (see [Technical-Details](https://github.com/Descended/MaplestoryDiscBot/wiki/Technical-Details))  
 ### Option A: Maven-based Project
-  - Head to [start.spring.io](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.3.5.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.Spirit&artifactId=API&name=Spirit&description=Web%20Api&packageName=com.Spirit.API&dependencies=web)  
-    - Change the java version to the one you're using and make sure "Spring Web" is in the dependencies list.  
+  - Head to the [Spring Initializr](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.3.5.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.Spirit&artifactId=API&name=Spirit&description=Web%20Api&packageName=com.Spirit.API&dependencies=web) to have a **Spring Boot** project structure automagically generated for you  
+    - Change the **Java version** to the one you're using, and make sure "**Spring Web**" is in the dependencies list  
     - If your project is not a maven project visit [this](https://www.jetbrains.com/help/idea/convert-a-regular-project-into-a-maven-project.html) tutorial by Jetbrains  
     - Grab the pom.xml from the generated zip file.
-    - Put the contents in the pom.xml of your Maplestory source
-    - Maven should automatically import everything thats needed, if this is not the case opent he Maven tab and click on "Reimport all Maven Projects"
+    - Add its contents into the pom.xml of your MapleStory source code  
+    - Maven should automagically import/resolve the dependencies
+      - If this is not the case, open the **Maven** tab and click on "**Re-import all Maven Projects**"
 
 ### Option B: Manual Dependency Management
-... You're on your own for this (unless someone wishes to contribute documentation).
+... You're on your own for this (unless someone wishes to contribute documentation)
 
 
-## 4.1. Setting up the Web Api
-
-  - After installing make a new folder where you handle everything for the Api.
-  - Make a new file called ApiApplication with the following code:
+## 5. Setting up the Web Api
+  - After resolving dependencies, create a new folder in the source code for the API-related files  
+  - Create a new **ApiApplication** class with the following code:  
   
 ```java
 import org.springframework.boot.SpringApplication;
@@ -88,9 +89,8 @@ public class ApiApplication {
     }
 }  
 ```
-  - Now head to this [page](https://github.com/Descended/MaplestoryDiscBot/releases/tag/v0.1.1-alpha) and download the premade Api functions or make your own
-
-  - After that go to the class that launches your Maplestory server and add: 
+  - Download the proprietary API functions from [this page](https://github.com/Descended/MaplestoryDiscBot/releases/tag/v0.1.1-alpha) (or make your own)  
+  - Go to the part of your source code that launches your MapleStory server and add the following line: 
 ```java
 ApiApplication.init();
 ```
