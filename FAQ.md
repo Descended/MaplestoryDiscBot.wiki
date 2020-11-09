@@ -1,5 +1,14 @@
 # Frequently Asked Questions
 
+## Why am I getting Discord errors?
+If you're getting either:
+> discord.errors.HTTPException: 401 Unauthorized (error code: 0): 401: Unauthorized  
+
+or:  
+> discord.errors.LoginFailure: Improper token has been passed.  
+
+Please make sure you have [configured your bot](https://github.com/Descended/MaplestoryDiscBot/wiki/Setup#4-configure-the-bot) prior to use!
+
 ## Why is role-assignment not working?
 As of `discord.py v1.5` you need to have **Privileged Gateway Intents** enabled for this.  
 Refer to the [official documentation](https://discordpy.readthedocs.io/en/latest/intents.html) for more information.  
