@@ -51,3 +51,8 @@ Else, you may [open an issue](https://github.com/Descended/MaplestoryDiscBot/iss
 Probably.  
 While it has yet to been tested specifically, the bot has been designed to be cross-platform and should work on Linux.  
 You may [report any problems you encounter](https://github.com/Descended/MaplestoryDiscBot/issues).  
+
+## What's the YAML-config branch for?
+It was an experimental branch to test out the use of YAML for config files.  
+It has since been abandoned as it does not provide improvement to workflow.  
+The branch remains for reference purposes, in case YAML support is needed for future **TEAM SPIRIT** projects.  
