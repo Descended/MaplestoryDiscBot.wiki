@@ -9,6 +9,31 @@ Yes.
 As of the time of writing, this project is not distributed as frozen standalone/portable programs.  
 You will need to have **Python 3.6** installed for this program to work.
 
+## Why does it give me an error when I try to use Python?  
+Do you see the following error when you try to use Python in the command line after installing?  
+#### PowerShell:
+> python: The term 'python' is not recognized as the name of a cmdlet, function, script file, or operable program.
+> Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+#### Command Prompt:
+> 'python' is not recognized as an internal or external command,
+> operable program or batch file.
+
+If so, you need to add Python to your environment variables:  
+#### Windows 10:
+  1. Hit **Start**, and start typing the following: *Edit the system environment variables*  
+      - A search result should come up as you type: hit **Enter** or click **Open** 
+  2. Click on the **Advanced** tab, and click on **Environment Variables...** at the bottom
+  3. Look for a variable named **Path** 
+      - Click **New...** to create one, if it does not already exist
+      - Otherwise, hit **Edit...**
+  4. Click **New**
+  5. Fill in the location where Python is installed
+      - In my case, this was `C:\Users\Admin\AppData\Local\Programs\Python\Python36\`
+  6. Hit **OK** for all windows when you're done, and close/re-open the terminal you're using
+  7. Use the command `Python --version`
+      - It should now tell you the Python version correctly
+
 ### Installation using Chocolatey
 If you have **Chocolatey**, you may install **Python 3.6.8** using the following command: `choco install python --version=3.6.8.20200110`
 ### Installation from official source
