@@ -9,6 +9,14 @@ Yes.
 As of the time of writing, this project is not distributed as frozen standalone/portable programs.  
 You will need to have **Python 3.6** installed for this program to work.
 
+### Installation using Chocolatey
+If you have **Chocolatey**, you may install **Python 3.6.8** using the following command: `choco install python --version=3.6.8.20200110`
+### Installation from official source
+You may choose to download and install **Python 3.6.8** from the [official website](https://www.python.org/downloads/release/python-368/).  
+### Installation from unofficial source
+You may choose to download and install **Python 3.6.12** from the SpiritSuite [Tool Archive](https://github.com/KOOKIIEStudios/ToolArchive/tree/main/Python36_12) at your own risk.  
+*Note that this is an unofficial installer.*  
+
 ## Why does it give me an error when I try to use Python?  
 Do you see the following error when you try to use Python in the command line after installing?  
 #### PowerShell:
@@ -33,14 +41,6 @@ If so, you need to add Python to your environment variables:
   6. Hit **OK** for all windows when you're done, and close/re-open the terminal you're using
   7. Use the command `Python --version`
       - It should now tell you the Python version correctly
-
-### Installation using Chocolatey
-If you have **Chocolatey**, you may install **Python 3.6.8** using the following command: `choco install python --version=3.6.8.20200110`
-### Installation from official source
-You may choose to download and install **Python 3.6.8** from the [official website](https://www.python.org/downloads/release/python-368/).  
-### Installation from unofficial source
-You may choose to download and install **Python 3.6.12** from the SpiritSuite [Tool Archive](https://github.com/KOOKIIEStudios/ToolArchive/tree/main/Python36_12) at your own risk.  
-*Note that this is an unofficial installer.*  
 
 ## Can you add *so-and-so* features?
 Maybe.  
