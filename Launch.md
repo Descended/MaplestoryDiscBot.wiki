@@ -3,13 +3,13 @@
 Run the batch file `start.bat`  
   - Follow through the on-screen instructions.  
 
-Note: If you would like the bot to restart itself on crashes, un-comment out lines 26-27 & 34-35.
+Note: If you would like the bot to restart itself on crashes, de-comment out lines 26-27 & 34-35.  
 
 ---
 ### Manual launch Method:
 #### Option A: Using the virtual environment
-The virtual environment is part of the repository (as of time of writing).  
-You may use it after cloning without needing to set it up yourself.
+Please see the [setup page](https://github.com/Descended/MaplestoryDiscBot/wiki/Setup) on how to setup your virtual environment prior to use.  
+
 ##### Command Prompt route:
   - Activate the virtual environment using the following command: `call venv\scripts\activate.bat`
     - Note: You can deactivate the venv by using the command `deactivate`
@@ -21,4 +21,5 @@ You may use it after cloning without needing to set it up yourself.
     
   
 #### Option B: Using the global environment
+Note: You will need to make sure that the global environment is set up such that the dependencies are all resolved.  
   - `python src/Main.py`
