@@ -1,7 +1,9 @@
 # Instructions to start running the bot
+Note: please see the [setup page](https://github.com/Descended/MaplestoryDiscBot/wiki/Setup) on how to setup your virtual environment prior to use.
 ### Auto-launch Method:
 Run the batch file `start.bat`  
   - Follow through the on-screen instructions.  
+  - Note: It defaults to **Option A: Using the virtual environment** if you don't make a choice in 10 seconds
 
 Note: If you would like the bot to restart itself on crashes, de-comment out lines 26-27 & 34-35.  
 
