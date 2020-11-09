@@ -101,16 +101,16 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
    
 @SpringBootApplication
-public class ApiApplication { 
+public class apiApplication { 
     public static void init() {
-        SpringApplication.run(ApiApplication.class);
+        SpringApplication.run(apiApplication.class);
     }
 }  
 ```
   - Download the proprietary API functions from [this page](https://github.com/Descended/MaplestoryDiscBot/releases/tag/v0.1.1-alpha) (or make your own)  
   - Go to the part of your source code that launches your MapleStory server and add the following line: 
 ```java
-ApiApplication.init();
+apiApplication.init();
 ```
   
 
