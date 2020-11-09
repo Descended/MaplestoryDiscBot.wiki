@@ -1,4 +1,5 @@
 ## 1. Get the files
+**NOTE: MAKE SURE YOU HAVE PYTHON 3.6 INSTALLED (See [FAQ](https://github.com/Descended/MaplestoryDiscBot/wiki/FAQ))**
 
 ### Option A: The latest and greatest! (Git clones)
 Here are 3 ways you can do this:
@@ -35,7 +36,24 @@ Alternatively, you may choose to download the stable releases:
 Go to the [release page](https://github.com/Descended/MaplestoryDiscBot/releases) to find all the source code archives
 
 ---
-## 2. Generate A Token  
+## 2. Generate the virtual environment
+
+### Command line route:
+  - In the root of the repository, create a virtual environment using `Python -m venv venv`
+    - Substitute "Python" with whichever command you have assigned to Python 3.6
+    - Refer to the [FAQ](https://github.com/Descended/MaplestoryDiscBot/wiki/FAQ) if you encounter an error
+  - Activate the virtual environment using `call venv\scripts\activate.bat` in Command Prompt 
+    - The command is `venv/scripts/activate` in Power Shell
+    - Note: PowerShell can take both backslash and forward slashes, but CMD only accepts backslashes
+    - Note: You can deactivate the venv by using the command deactivate
+  - Use the command `venv/scripts/pip install -r requirements.txt` to install the required modules
+    - Use `venv\scripts\pip install wheel`, if the above commands throw errors
+### GUI route:
+... Err  
+Good luck.
+
+---
+## 3. Generate A Token  
 #### Creating a New Discord Application/Bot:  
   - Visit the [Discord Developer Portal](https://discord.com/developers/applications)
     - Login (if applicable)
@@ -47,7 +65,7 @@ Go to the [release page](https://github.com/Descended/MaplestoryDiscBot/releases
   - Under **Token**, click on the **Copy** button to have it added to your clipboard :octocat:
     - Note: Scroll down to `SERVER MEMBER INTENTS` and enable it for the bot to access role adding feature! (See [FAQ](https://github.com/Descended/MaplestoryDiscBot/wiki/FAQ))
 ---
-## 3. Configure The Bot
+## 4. Configure The Bot
 **PLEASE CONFIGURE THE BOT PRIOR TO FIRST USE**  
 You will need to fill in the required fields in the config file before running the bot for the first time!  
 
@@ -58,8 +76,8 @@ You will need to fill in the required fields in the config file before running t
 **NOTE:** This bot assumes that it is run on the same machine as the private server & its database
   - This behaviour can be altered through the config file as well  
 
-## 4. Installing the Web Api
-**The Web Api is used to establish a connection between the Discord bot and the MapleStory server, for a feature-rich Discord presence**  
+## 5. Installing the Web API
+**The Web API is used to establish a connection between the Discord bot and the MapleStory server, for a feature-rich Discord presence**  
 At the moment, it only supports HeavenMS-based sources (see [Technical-Details](https://github.com/Descended/MaplestoryDiscBot/wiki/Technical-Details))  
 ### Option A: Maven-based Project
   - Head to the [Spring Initializr](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.3.5.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.Spirit&artifactId=API&name=Spirit&description=Web%20Api&packageName=com.Spirit.API&dependencies=web) to have a **Spring Boot** project structure automagically generated for you  
@@ -74,7 +92,7 @@ At the moment, it only supports HeavenMS-based sources (see [Technical-Details](
 ... You're on your own for this (unless someone wishes to contribute documentation)
 
 
-## 5. Setting up the Web Api
+## 6. Setting up the Web API
   - After resolving dependencies, create a new folder in the source code for the API-related files  
   - Create a new **ApiApplication** class with the following code:  
   
