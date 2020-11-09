@@ -69,7 +69,7 @@ Good luck.
 **PLEASE CONFIGURE THE BOT PRIOR TO FIRST USE**  
 You will need to fill in the required fields in the config file before running the bot for the first time!  
 
-**Configuration file path: `src/settings/Config.py`**  
+**[Configuration file](https://github.com/Descended/MaplestoryDiscBot/blob/main/src/settings/Config.py) path: `src/settings/Config.py`**  
   - The config file has all the required fields marked out as **REQUIRED**  
   - The config file has all its fields explained with comments   
   
