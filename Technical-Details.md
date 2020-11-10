@@ -22,19 +22,19 @@ Commands in this bot follow a specific format (courtesy of **Asura**):
 
 ```py
 @staticmethod
-        @command(
-            cmd=["anycommandnamehere"],  # required; list of command aliases - single String allowed: cmd="my_command"
-            toggle=Config.TOGGLE_ON_OFF['handle_foo'],  # optional; enable toggle on/off in config - MUST BE BOOL
-            role = ["anyrole"]  # optional; restrict usage to this list of roles - single String allowed
-            excl_channel = ["anychanel"]  # optional; ban the use of this command in these channels - single String allowed
-            channel = ["anychanel"]  # optional; restrict usage to certain channels - single String allowed
-        )
-        async def handle_foo(client, txt_channel, author, msg, message) \
-            -> "Description of commands go here":
-            # CODE GOES HERE
-            # await txt_channel.send("Some message")  # text sends are the reason for async command functions
-            # return True for success
-            # return False for failure
+@command(
+    cmd=["anycommandnamehere"],  # required; list of command aliases - single String allowed: cmd="my_command"
+    toggle=Config.TOGGLE_ON_OFF['handle_foo'],  # optional; enable toggle on/off in config - MUST BE BOOL
+    role = ["anyrole"]  # optional; restrict usage to this list of roles - single String allowed
+    excl_channel = ["anychanel"]  # optional; ban the use of this command in these channels - single String allowed
+    channel = ["anychanel"]  # optional; restrict usage to certain channels - single String allowed
+)
+async def handle_foo(client, txt_channel, author, msg, message) \
+        -> "Description of commands go here":
+    # CODE GOES HERE
+    # await txt_channel.send("Some message")  # text sends are the reason for async command functions
+    # return True for success
+    # return False for failure
 ```
 
 A gentle reminder that sending text to the Discord channel is quite a slow process, and Python is restricted by the GIL. So please, please, please remember to use `async` for all text sending.
