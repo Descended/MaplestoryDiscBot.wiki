@@ -56,6 +56,9 @@ Maybe.
 You are welcome to [PR](https://github.com/Descended/MaplestoryDiscBot/pulls) your own custom features, if you would like to contribute to the project!  
 Else, you may [open an issue](https://github.com/Descended/MaplestoryDiscBot/issues) to request for certain features. (Reviewed on a case-by-case basis)  
 
+## How do I add new commands?
+Please refer to the [Technical Details](https://github.com/Descended/MaplestoryDiscBot/wiki/Technical-Details) page to understand more about how commands work.
+
 ## Can this be run on Linux?
 Probably.  
 While it has yet to been tested specifically, the bot has been designed to be cross-platform and should work on Linux.  
