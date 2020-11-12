@@ -94,7 +94,7 @@ At the moment, it only supports HeavenMS-based sources (see [Technical-Details](
 
 ## 6. Setting up the Web API
   - After resolving dependencies, create a new folder in the source code for the API-related files  
-  - Create a new **ApiApplication** class with the following code:  
+  - Create a new **apiApplication** class with the following code:  
   
 ```java
 import org.springframework.boot.SpringApplication;
