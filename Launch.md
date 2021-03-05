@@ -13,7 +13,10 @@ Note: If you would like the bot to restart itself on crashes, de-comment out lin
 1. Add permissions for the script file.
     - i.e. `chmod 755 setup.sh start.sh`
     - `setup.sh` will automatically create a virtual environment with all the right dependencies when it is run (`./setup.sh`)
-    - Note: `setup.sh` requires `pip` to be installed first!
+    - Note: `setup.sh` requires `pip` and MySQL to be installed first!
+    - Use either (i.e. MySQL or MariaDB), if you run into errors with setup.sh:
+      - `sudo apt-get install libmysqlclient-dev` or
+      - `sudo apt-get install libmariadbclient-dev`
 2. Run
     - i.e. `./start.sh`
 
