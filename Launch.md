@@ -11,10 +11,10 @@ Note: If you would like the bot to restart itself on crashes, de-comment out lin
 ### 2) *LINUX:*
 
 1. Add permissions for the script file.
-  - i.e. `chmod 755 setup.sh start.sh`
-  - `setup.sh` will automatically create a virtual environment with all the right dependencies when it is run (`./setup.sh`)
+    - i.e. `chmod 755 setup.sh start.sh`
+    - `setup.sh` will automatically create a virtual environment with all the right dependencies when it is run (`./setup.sh`)
 2. Run
-  - i.e. `./start.sh`
+    - i.e. `./start.sh`
 
 ---
 ## Manual launch Method:
