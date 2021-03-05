@@ -13,6 +13,7 @@ Note: If you would like the bot to restart itself on crashes, de-comment out lin
 1. Add permissions for the script file.
     - i.e. `chmod 755 setup.sh start.sh`
     - `setup.sh` will automatically create a virtual environment with all the right dependencies when it is run (`./setup.sh`)
+    - Note: `setup.sh` requires `pip` to be installed first!
 2. Run
     - i.e. `./start.sh`
 
