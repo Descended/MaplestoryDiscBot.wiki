@@ -101,9 +101,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
    
 @SpringBootApplication
-public class apiApplication { 
+public class ApiApplication { 
     public static void init() {
-        SpringApplication.run(apiApplication.class);
+        SpringApplication.run(ApiApplication.class);
     }
 }  
 ```
